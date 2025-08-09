@@ -1,0 +1,15 @@
+
+# Environment-specific ignores
+*.tfvars
+.terraform/
+*.tfstate*
+terraform.tfplan
+*.tfplan
+override.tf
+override.tf.json
+.terraform.lock.hcl
+
+# Sensitive files
+*password*
+*secret*
+*key*
